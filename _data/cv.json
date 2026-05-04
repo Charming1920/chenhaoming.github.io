@@ -1,0 +1,239 @@
+{
+  "basics": {
+    "name": "Haoming Chen",
+    "label": "Undergraduate Student",
+    "image": "",
+    "email": "chenhaoming1@stu.scu.edu.cn",
+    "phone": "+86 18282217554",
+    "url": "https://charming1920.github.io/",
+    "summary": "Undergraduate student in Computer Science and Technology at Sichuan University, focusing on multi-agent reinforcement learning, risk-sensitive reinforcement learning, multi-robot collaboration, and autonomous vehicle mapping, localization, and navigation.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Chengdu",
+      "countryCode": "CN",
+      "region": "Sichuan"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "charming1920",
+        "url": "https://github.com/charming1920"
+      },
+      {
+        "network": "Personal Website",
+        "username": "charming1920",
+        "url": "https://charming1920.github.io/"
+      }
+    ]
+  },
+  "work": [],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "Sichuan University",
+      "location": "Chengdu, China",
+      "url": "https://www.scu.edu.cn/",
+      "area": "Computer Science and Technology",
+      "studyType": "Bachelor",
+      "startDate": "2023-09",
+      "endDate": "2027-07",
+      "score": "Top 5% in major ranking (first five semesters)",
+      "courses": [
+        "Advanced Programming I (94)",
+        "Advanced Programming II (92)",
+        "Assembly Language Programming (94)",
+        "Operating System Principles (93)",
+        "Microcomputer System and Interface Technology (93)",
+        "Data Structures and Algorithm Analysis (90)",
+        "Computer Networks (90)",
+        "Database System Principles (90)"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "title": "Second-Class Comprehensive Scholarship",
+      "date": "2024",
+      "awarder": "Sichuan University",
+      "url": "",
+      "summary": ""
+    },
+    {
+      "title": "First-Class Individual Scholarship",
+      "date": "2024",
+      "awarder": "Sichuan University",
+      "url": "",
+      "summary": ""
+    },
+    {
+      "title": "Provincial First Prize in National College Student Mathematical Modeling Contest",
+      "date": "2024",
+      "awarder": "China Society for Industrial and Applied Mathematics",
+      "url": "",
+      "summary": ""
+    },
+    {
+      "title": "Provincial Second Prize in National College Student Mathematics Competition",
+      "date": "2024",
+      "awarder": "Chinese Mathematical Society",
+      "url": "",
+      "summary": ""
+    }
+  ],
+  "certificates": [],
+  "publications": [
+    {
+      "name": "MS-PPO: Mean-Standard Deviation Proximal Policy Optimization for Reliable Parking Space Search in Structured Environments",
+      "publisher": "AAAI Conference on Artificial Intelligence (AAAI)",
+      "releaseDate": "2026",
+      "url": "",
+      "summary": "Accepted. Co-authors: H. Chen and H. Guo*"
+    },
+    {
+      "name": "MV-FAC: Mean–Variance Value Function Factorization for Multi-Robot Mean–Standard Deviation Moving Target Search",
+      "publisher": "International Joint Conference on Artificial Intelligence (IJCAI)",
+      "releaseDate": "2026",
+      "url": "",
+      "summary": "Under Review. Co-authors: H. Chen, H. Lu, H. Guo*, and J. Lv"
+    },
+    {
+      "name": "Q-FAC: Quantile Value Function Factorization for Multi-Robot Moving Target Search with High Percentile Confidence",
+      "publisher": "International Joint Conference on Artificial Intelligence (IJCAI)",
+      "releaseDate": "2026",
+      "url": "",
+      "summary": "Under Review. Co-authors: H. Lu, H. Chen, H. Guo*, and J. Lv"
+    },
+    {
+      "name": "Adv-FAC: Adversarial Value Function Factorization for Multi-Robot Mean–Standard Deviation Adversarial Moving Target Search",
+      "publisher": "Annual Conference on Neural Information Processing Systems (NeurIPS)",
+      "releaseDate": "2026",
+      "url": "",
+      "summary": "In Preparation. Co-authors: H. Chen and H. Guo*"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming Languages",
+      "level": "Advanced",
+      "icon": "fa-solid fa-code",
+      "keywords": [
+        "Python",
+        "C/C++",
+        "MATLAB",
+        "Java",
+        "Linux"
+      ]
+    },
+    {
+      "name": "Machine Learning & Robotics",
+      "level": "Advanced",
+      "icon": "fa-solid fa-robot",
+      "keywords": [
+        "PyTorch",
+        "Reinforcement Learning",
+        "ROS1",
+        "Gazebo",
+        "SLAM"
+      ]
+    },
+    {
+      "name": "Development Tools",
+      "level": "Advanced",
+      "icon": "fa-solid fa-tools",
+      "keywords": [
+        "Git",
+        "LaTeX",
+        "Arduino"
+      ]
+    },
+    {
+      "name": "Academic Writing",
+      "level": "Intermediate",
+      "icon": "fa-solid fa-pen",
+      "keywords": [
+        "Grant Proposal Writing",
+        "Research Project Application",
+        "Reviewer Response",
+        "Project Final Report"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Chinese",
+      "fluency": "Native speaker",
+      "icon": ""
+    },
+    {
+      "language": "English",
+      "fluency": "Fluent",
+      "icon": ""
+    }
+  ],
+  "interests": [
+    {
+      "name": "Multi-Agent Reinforcement Learning",
+      "icon": "fa-solid fa-network-wired",
+      "keywords": []
+    },
+    {
+      "name": "Risk-Sensitive Reinforcement Learning",
+      "icon": "fa-solid fa-shield-halved",
+      "keywords": []
+    },
+    {
+      "name": "Multi-Robot Collaboration",
+      "icon": "fa-solid fa-users",
+      "keywords": []
+    },
+    {
+      "name": "Autonomous Vehicle Navigation",
+      "icon": "fa-solid fa-car",
+      "keywords": [
+        "Mapping",
+        "Localization",
+        "Path Planning"
+      ]
+    }
+  ],
+  "references": [],
+  "projects": [
+    {
+      "name": "Full-Stack Development of Lightweight Autonomous Golf Cart - First in Southwest China Universities",
+      "summary": "Core member of joint project between Sichuan University and National University of Singapore, led by Prof. Hongliang Guo, Prof. Marcelo Ang Jr., Prof. Jiancheng Lv, and Prof. Yingjie Zhou.",
+      "highlights": [
+        "Hardware System Integration: Completed wire control modification, electrification transformation, and multi-source sensor integration based on ordinary golf cart, building a reliable engineered vehicle platform.",
+        "Software Architecture Development: Utilized multi-source fusion localization and prediction algorithms to handle complex campus environments.",
+        "Real Vehicle Deployment and Testing: Completed open road testing at Sichuan University Jiangan Campus, achieving autonomous cruising, turning, and dynamic obstacle avoidance functions."
+      ],
+      "startDate": "2025-06",
+      "endDate": "2025-11",
+      "url": "",
+      "keywords": ["ROS1", "Arduino", "C++", "Python", "SLAM"]
+    },
+    {
+      "name": "Smart Search - Reliable Parking Space Search System Based on Mean-Standard Deviation Proximal Policy Optimization",
+      "summary": "Project leader under the guidance of Prof. Hongliang Guo at Sichuan University Machine Learning and Industrial Intelligence Application Engineering Research Center of Ministry of Education.",
+      "highlights": [
+        "Theoretical and Algorithmic Innovation: Proposed MS-PPO algorithm addressing the pain point of traditional algorithms ignoring search uncertainty, derived second-order Bellman equation and dual-objective policy gradient theorem, solving the mathematical challenge of non-linear additivity of standard deviation.",
+        "Policy Optimization Implementation: Designed modular architecture including MS-TD and MS-PG, introduced generalized advantage estimation to balance dual optimization of mean and variance, achieving 'stable yet fast' search strategy in various complex topological road networks.",
+        "Full-Stack System Deployment: Independently built autonomous driving experimental platform based on golf cart, realized full-process autonomous planning and parking in real underground garage."
+      ],
+      "startDate": "2025-11",
+      "endDate": "2026-10",
+      "url": "",
+      "keywords": ["PyTorch", "Reinforcement Learning", "ROS1", "SLAM"]
+    }
+  ],
+  "patents": [
+    {
+      "name": "Reinforcement Learning-Based Reliable Parking Space Search Method and System",
+      "inventor": "Haoming Chen, Hongliang Guo",
+      "number": "202511378651.9",
+      "status": "Under Substantive Examination",
+      "date": "2025",
+      "summary": "Invention patent for intelligent parking space search system using reinforcement learning."
+    }
+  ]
+}
